@@ -126,7 +126,7 @@
             >;
         };
 
-        macro_layer {
+        cmd_shift_layer {
             bindings = <
 &none  &kp LG(LS(NUMBER_1))  &kp LG(LS(NUMBER_2))  &kp LG(LS(NUMBER_3))  &kp LG(LS(NUMBER_4))  &kp LG(LS(NUMBER_5))    &kp RG(NUMBER_1)  &kp RG(NUMBER_2)   &kp RG(NUMBER_3)   &kp RG(NUMBER_4)  &kp RG(N5)        &none
 &none  &kp LG(LS(NUMBER_6))  &kp LG(LS(NUMBER_7))  &kp LG(LS(NUMBER_8))  &kp LG(LS(NUMBER_9))  &kp LG(LS(NUMBER_0))    &kp RG(NUMBER_6)  &kp RG(NUMBER_7)   &kp RG(NUMBER_8)   &kp RG(NUMBER_9)  &kp RG(NUMBER_0)  &none
@@ -135,12 +135,21 @@
             >;
         };
 
-        hyper_layer {
+        hyper_layer_1 {
             bindings = <
-&trans  &kp LC(LA(LG(NUMBER_1)))  &kp LA(LC(LG(NUMBER_2)))  &kp LG(LC(LA(NUMBER_3)))  &kp LG(LC(LA(NUMBER_4)))  &kp LG(LC(LA(NUMBER_5)))    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &kp LG(LC(LA(NUMBER_6)))  &kp LG(LC(LA(NUMBER_7)))  &kp LG(LC(LA(NUMBER_8)))  &kp LG(LC(LA(NUMBER_9)))  &kp LG(LC(LA(NUMBER_0)))    &trans  &trans  &trans  &trans  &trans  &trans
-&trans  &trans                    &trans                    &trans                    &trans                    &trans                      &trans  &trans  &trans  &trans  &trans  &trans
-                                                            &trans                    &trans                    &trans                      &trans  &trans  &trans
+&trans  &kp LC(LA(LG(NUMBER_1)))  &kp LA(LC(LG(NUMBER_2)))  &kp LG(LC(LA(NUMBER_3)))  &kp LG(LC(LA(NUMBER_4)))  &kp LG(LC(LA(NUMBER_5)))    &trans  &trans                   &trans  &trans  &trans          &trans
+&trans  &kp LG(LC(LA(NUMBER_6)))  &kp LG(LC(LA(NUMBER_7)))  &kp LG(LC(LA(NUMBER_8)))  &kp LG(LC(LA(NUMBER_9)))  &kp LG(LC(LA(NUMBER_0)))    &trans  &trans                   &trans  &trans  &kp LEFT_SHIFT  &trans
+&trans  &trans                    &trans                    &trans                    &trans                    &trans                      &trans  &trans                   &trans  &trans  &trans          &trans
+                                                            &sl 6                     &kp LG(LC(LA(TAB)))       &trans                      &trans  &kp LG(LC(LA(LS(TAB))))  &trans
+            >;
+        };
+
+        hyper_layer_2 {
+            bindings = <
+&kp LG(LC(LA(ESC)))  &kp LC(LA(LG(Q)))  &kp LA(LC(LG(W)))  &kp LG(LC(LA(E)))  &kp LG(LC(LA(R)))    &kp LG(LC(LA(T)))    &kp LG(LC(LA(Y)))  &kp LG(LC(LA(U)))        &kp LG(LC(LA(I)))      &kp LG(LC(LA(O)))       &kp LG(LC(LA(P)))          &trans
+&trans               &kp LG(LC(LA(A)))  &kp LG(LC(LA(S)))  &kp LG(LC(LA(D)))  &kp LG(LC(LA(F)))    &kp LG(LC(LA(G)))    &kp LG(LC(LA(H)))  &kp LG(LC(LA(J)))        &kp LG(LC(LA(K)))      &kp LG(LC(LA(L)))       &kp LG(LC(LA(SEMICOLON)))  &kp LG(LC(LA(SQT)))
+&trans               &kp LG(LC(LA(Z)))  &kp LG(LC(LA(X)))  &kp LG(LC(LA(C)))  &kp LG(LC(LA(V)))    &kp LC(LA(LG(B)))    &kp LG(LC(LA(N)))  &kp LC(LA(LG(M)))        &kp LG(LC(LA(COMMA)))  &kp LG(LC(LA(PERIOD)))  &kp LG(LC(LA(SLASH)))      &trans
+                                                           &sl 5              &kp LG(LC(LA(TAB)))  &trans               &trans             &kp LG(LC(LA(LS(TAB))))  &trans
             >;
         };
     };
