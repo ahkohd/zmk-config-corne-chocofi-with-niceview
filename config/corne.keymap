@@ -146,10 +146,10 @@
 
         hyper_layer_2 {
             bindings = <
-&kp LG(LC(LA(ESC)))  &kp LC(LA(LG(Q)))  &kp LA(LC(LG(W)))  &kp LG(LC(LA(E)))  &kp LG(LC(LA(R)))    &kp LG(LC(LA(T)))    &kp LG(LC(LA(Y)))  &kp LG(LC(LA(U)))        &kp LG(LC(LA(I)))      &kp LG(LC(LA(O)))       &kp LG(LC(LA(P)))          &trans
-&trans               &kp LG(LC(LA(A)))  &kp LG(LC(LA(S)))  &kp LG(LC(LA(D)))  &kp LG(LC(LA(F)))    &kp LG(LC(LA(G)))    &kp LG(LC(LA(H)))  &kp LG(LC(LA(J)))        &kp LG(LC(LA(K)))      &kp LG(LC(LA(L)))       &kp LG(LC(LA(SEMICOLON)))  &kp LG(LC(LA(SQT)))
-&trans               &kp LG(LC(LA(Z)))  &kp LG(LC(LA(X)))  &kp LG(LC(LA(C)))  &kp LG(LC(LA(V)))    &kp LC(LA(LG(B)))    &kp LG(LC(LA(N)))  &kp LC(LA(LG(M)))        &kp LG(LC(LA(COMMA)))  &kp LG(LC(LA(PERIOD)))  &kp LG(LC(LA(SLASH)))      &trans
-                                                           &sl 5              &kp LG(LC(LA(TAB)))  &trans               &trans             &kp LG(LC(LA(LS(TAB))))  &trans
+&kp LG(LC(LA(ESC)))  &kp LC(LA(LG(Q)))                &kp LA(LC(LG(W)))  &kp LG(LC(LA(E)))  &kp LG(LC(LA(R)))    &kp LG(LC(LA(T)))    &kp LG(LC(LA(Y)))  &kp LG(LC(LA(U)))        &kp LG(LC(LA(I)))      &kp LG(LC(LA(O)))       &kp LG(LC(LA(P)))                        &trans
+&trans               &hml (LEFT_SHIFT) LG(LC(LA(A)))  &kp LG(LC(LA(S)))  &kp LG(LC(LA(D)))  &kp LG(LC(LA(F)))    &kp LG(LC(LA(G)))    &kp LG(LC(LA(H)))  &kp LG(LC(LA(J)))        &kp LG(LC(LA(K)))      &kp LG(LC(LA(L)))       &hmr (LEFT_SHIFT) LG(LA(LC(SEMICOLON)))  &kp LG(LC(LA(SQT)))
+&trans               &kp LG(LC(LA(Z)))                &kp LG(LC(LA(X)))  &kp LG(LC(LA(C)))  &kp LG(LC(LA(V)))    &kp LC(LA(LG(B)))    &kp LG(LC(LA(N)))  &kp LC(LA(LG(M)))        &kp LG(LC(LA(COMMA)))  &kp LG(LC(LA(PERIOD)))  &kp LG(LC(LA(SLASH)))                    &trans
+                                                                         &trans             &kp LG(LC(LA(TAB)))  &trans               &trans             &kp LG(LC(LA(LS(TAB))))  &trans
             >;
         };
     };
